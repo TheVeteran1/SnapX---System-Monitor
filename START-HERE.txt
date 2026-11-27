@@ -1,0 +1,17 @@
+SnapX CLI
+
+Features
+- Prints basic system information in the terminal.
+- After you confirm with y, takes a screenshot every 5 seconds.
+- Saves screenshots locally in the captures folder.
+- Press Ctrl+C to stop.
+- No GUI, network connection, remote server, or background startup.
+
+Windows setup (PowerShell)
+1. Extract the SnapX_CLI folder.
+2. Open PowerShell in the folder containing snapx.py.
+3. Run:
+   py -m pip install -r requirements.txt
+   py snapx.py
+
+You do not need to activate a virtual environment to run these commands.
